@@ -1,0 +1,131 @@
+:root {
+  --color-blue: #007BFF;
+  --color-white: #FFFFFF;
+  --color-grey: #2B2B2B;
+  --color-pink: #FF4081;
+  --color-green: #4CAF50;
+  --color-anthracite: #1C1C1C;
+
+  --font-primary: 'Montserrat', sans-serif;
+  --font-secondary: 'Open Sans', 'Roboto', sans-serif;
+}
+
+body {
+  font-family: var(--font-secondary);
+  color: var(--color-grey);
+  margin: 0;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  color: var(--color-anthracite);
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.hero {
+  background-color: var(--color-blue);
+  color: var(--color-white);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  color: var(--color-white);
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero .subline {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: var(--color-pink);
+  color: var(--color-white);
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-family: var(--font-primary);
+  font-weight: bold;
+  margin: 10px;
+}
+
+.secondary-cta {
+  background-color: transparent;
+  border: 2px solid var(--color-white);
+}
+
+.section {
+  padding: 40px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.section:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.image-container {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+  background-color: var(--color-anthracite);
+  color: var(--color-white);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: var(--color-white);
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+}
+
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav li a:hover {
+    background-color: #111;
+}
+
+

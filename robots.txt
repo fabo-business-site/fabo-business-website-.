@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fabo-business-site.vercel.app/sitemap.xml
+
